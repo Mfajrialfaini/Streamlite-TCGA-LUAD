@@ -1,0 +1,110 @@
+[
+  {
+    "slide": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c",
+    "label": "Mutant",
+    "split": "train",
+    "pairs": [
+      {
+        "orig": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c/orig_0.png",
+        "norm": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c/norm_0.png",
+        "patch": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c_x10976_y21952"
+      },
+      {
+        "orig": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c/orig_1.png",
+        "norm": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c/norm_1.png",
+        "patch": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c_x24640_y43904"
+      },
+      {
+        "orig": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c/orig_2.png",
+        "norm": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c/norm_2.png",
+        "patch": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c_x3808_y22400"
+      },
+      {
+        "orig": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c/orig_3.png",
+        "norm": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c/norm_3.png",
+        "patch": "TCGA-55-6968-01Z-00-DX1.810e0fee-99ab-465b-8ae9-fb416e4dca3c_x9632_y26880"
+      }
+    ]
+  },
+  {
+    "slide": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9",
+    "label": "Mutant",
+    "split": "train",
+    "pairs": [
+      {
+        "orig": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9/orig_0.png",
+        "norm": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9/norm_0.png",
+        "patch": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9_x104832_y5152"
+      },
+      {
+        "orig": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9/orig_1.png",
+        "norm": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9/norm_1.png",
+        "patch": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9_x13664_y32480"
+      },
+      {
+        "orig": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9/orig_2.png",
+        "norm": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9/norm_2.png",
+        "patch": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9_x22848_y46368"
+      },
+      {
+        "orig": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9/orig_3.png",
+        "norm": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9/norm_3.png",
+        "patch": "TCGA-44-A4SU-01Z-00-DX1.AE2607C1-B208-4557-ADB4-6AAF03C6D3A9_x9856_y26880"
+      }
+    ]
+  },
+  {
+    "slide": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83",
+    "label": "Wildtype",
+    "split": "train",
+    "pairs": [
+      {
+        "orig": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83/orig_0.png",
+        "norm": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83/norm_0.png",
+        "patch": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83_x12320_y46816"
+      },
+      {
+        "orig": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83/orig_1.png",
+        "norm": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83/norm_1.png",
+        "patch": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83_x34048_y29120"
+      },
+      {
+        "orig": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83/orig_2.png",
+        "norm": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83/norm_2.png",
+        "patch": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83_x51968_y50400"
+      },
+      {
+        "orig": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83/orig_3.png",
+        "norm": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83/norm_3.png",
+        "patch": "TCGA-L9-A743-01Z-00-DX1.27ED2955-E8B5-4A3C-ADAA-82568ECCFB83_x9632_y50624"
+      }
+    ]
+  },
+  {
+    "slide": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822",
+    "label": "Wildtype",
+    "split": "train",
+    "pairs": [
+      {
+        "orig": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822/orig_0.png",
+        "norm": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822/norm_0.png",
+        "patch": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822_x15904_y65184"
+      },
+      {
+        "orig": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822/orig_1.png",
+        "norm": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822/norm_1.png",
+        "patch": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822_x39872_y56672"
+      },
+      {
+        "orig": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822/orig_2.png",
+        "norm": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822/norm_2.png",
+        "patch": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822_x60256_y29344"
+      },
+      {
+        "orig": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822/orig_3.png",
+        "norm": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822/norm_3.png",
+        "patch": "TCGA-62-A471-01Z-00-DX1.51A235BB-7F67-4C0D-8B15-2E26116D8822_x93856_y71008"
+      }
+    ]
+  }
+]
