@@ -62,6 +62,7 @@ def _note(text: str):
 def _find_ckpt_dir() -> Path | None:
     candidates = [
         BASE / "checkpoints",
+        BASE / "Hasil_Skenario_v3" / "checkpoints",
         BASE.parent / "Hasil_Skenario_v3" / "checkpoints",
     ]
     for p in candidates:
