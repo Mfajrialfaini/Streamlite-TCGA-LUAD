@@ -1,0 +1,35 @@
+{
+  "Swin-T+ABMIL": {
+    "agg": "ABMIL",
+    "backbone": "Swin",
+    "seed": 44,
+    "threshold": 0.5,
+    "feat_dim": 768,
+    "hid_dim": 512,
+    "att_dim": 128,
+    "ckpt": "ABMIL_Swin_seed44.pt",
+    "test_auroc": 0.8367
+  },
+  "Swin-T+CLAM": {
+    "agg": "CLAM",
+    "backbone": "Swin",
+    "seed": 42,
+    "threshold": 0.5,
+    "feat_dim": 768,
+    "hid_dim": 512,
+    "att_dim": 128,
+    "ckpt": "CLAM_Swin_seed42.pt",
+    "test_auroc": 0.7833
+  },
+  "DenseNet201+ABMIL": {
+    "agg": "ABMIL",
+    "backbone": "Dense",
+    "seed": 42,
+    "threshold": 0.5,
+    "feat_dim": 1920,
+    "hid_dim": 512,
+    "att_dim": 128,
+    "ckpt": "ABMIL_Dense_seed42.pt",
+    "test_auroc": 0.7367
+  }
+}
